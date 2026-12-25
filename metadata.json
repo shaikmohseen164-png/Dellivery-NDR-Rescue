@@ -1,0 +1,6 @@
+{
+  "name": "Dellivery NDR Rescue",
+  "description": "Multilingual WhatsApp-style NDR rescue agent, resilient TMS integration, eval harness, and operations console for Dellivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
